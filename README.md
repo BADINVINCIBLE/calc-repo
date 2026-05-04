@@ -2,4 +2,5 @@
 
 Just a simple python calculator.
 
-## Do not make fun of me, Thank you.
+## Really excited
+learning python.
